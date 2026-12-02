@@ -198,7 +198,7 @@
     <commons-pool2.version>2.11.1</commons-pool2.version>
     <commons-vfs2.version>2.10.0</commons-vfs2.version>
     <commons-lang3.version>3.14.0</commons-lang3.version>
-    <commons-codec.version>1.15</commons-codec.version>
+    <commons-codec.version>1.23.0</commons-codec.version>
     <commons-text.version>1.10.0</commons-text.version>
     <commons-net.version>3.9.0</commons-net.version>
     <aws-java-sdk.version>1.12.791</aws-java-sdk.version>
