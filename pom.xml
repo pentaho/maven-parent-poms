@@ -1154,6 +1154,12 @@
         <version>${parquet.version}</version>
       </dependency>
       <dependency>
+        <!-- Pulled in by hive-serde; shades its own Jackson copy -->
+        <groupId>org.apache.parquet</groupId>
+        <artifactId>parquet-hadoop-bundle</artifactId>
+        <version>${parquet.version}</version>
+      </dependency>
+      <dependency>
         <groupId>org.apache.parquet</groupId>
         <artifactId>parquet-jackson</artifactId>
         <version>${parquet-jackson.version}</version>
