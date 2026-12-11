@@ -453,7 +453,7 @@
     <!-- endregion -->
 
     <hv-security-web.version>0.14.0</hv-security-web.version>
-    <snowflake-jdbc.version>3.24.0</snowflake-jdbc.version>
+    <snowflake-jdbc.version>4.4.1</snowflake-jdbc.version>
     <rome.version>1.18.0</rome.version>
     <rhino.version>1.7.15.1</rhino.version>
     <snakeyaml.version>2.2</snakeyaml.version>
